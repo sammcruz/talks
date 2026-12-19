@@ -383,6 +383,7 @@
     },
     {
       "id": "2026-12-11-christmas-power-data-platform",
+      "past": true,
       "date": "2026-12-11",
       "end_date": "2026-12-12",
       "event": "Christmas Power Data Platform 2026",
@@ -393,7 +394,9 @@
       "title": "Desarrolla en Fabric con agentes de IA usando Fabric CLI y Fabric Notebook Toolkit",
       "language": "es",
       "links": {
-        "event": "https://christmaspowerdataplatform.com/"
+        "event": "https://christmaspowerdataplatform.com/",
+        "slides": "slides/2026-12-11-christmas-power-data-platform.pdf",
+        "resources": "https://github.com/sammcruz/DataEngAgents"
       }
     }
   ],
