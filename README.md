@@ -4,6 +4,12 @@ Talks, workshops and training by [Samantha Cruz](https://github.com/sammcruz), D
 
 Slides are in [`slides/`](slides) as PDF, named `YYYY-MM-DD-event.pdf`. The single source of truth is [`data/events.json`](data/events.json); this README and my website are generated from it.
 
+## Upcoming
+
+| Date | Event | Talk | Role | Where | Links |
+|---|---|---|---|---|---|
+| 21 Jan 2027 | Claude Code Barcelona: New Year, New Commits | Claude Code + Databricks: Data Engineering Runs on a Harness | Speaker | Runroom, Gràcia (18:55 CET), Barcelona, Spain | – |
+
 ## Past events
 
 | Date | Event | Talk | Role | Where | Links |
