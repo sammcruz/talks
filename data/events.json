@@ -398,6 +398,20 @@
         "slides": "slides/2026-12-11-christmas-power-data-platform.pdf",
         "resources": "https://github.com/sammcruz/DataEngAgents"
       }
+    },
+    {
+      "id": "2027-01-21-claude-code-barcelona",
+      "date": "2027-01-21",
+      "event": "Claude Code Barcelona: New Year, New Commits",
+      "city": "Barcelona",
+      "country": "Spain",
+      "mode": "in-person",
+      "role": "Speaker",
+      "title": "Claude Code + Databricks: Data Engineering Runs on a Harness",
+      "language": "en",
+      "links": {},
+      "venue": "Runroom, Gràcia (18:55 CET)",
+      "description": "In this talk we'll explore the harness: everything around the model that turns an AI agent into a teammate that works the way your team does. We'll see in a live demo how rules, skills, subagents, guardrails and memory take a data engineering task on Databricks from GitHub issue to dashboard, without giving up human control."
     }
   ],
   "resources_base": "https://github.com/sammcruz/talks/blob/main/"
